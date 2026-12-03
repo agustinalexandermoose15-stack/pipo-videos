@@ -1,0 +1,1 @@
+{"level": "FÁCIL", "lcol": [80, 200, 120], "big": "¿QUIÉN SOY?", "opts": ["Gato", "Perro", "Pez"], "correct": 1, "next": "¡Sigue para otro\nanimal!", "lines": "Muevo la cola\ny digo ¡guau!", "reveal": "¡ERA EL PERRO!", "fig": "dog", "audio": "/home/claude/work/audio_q_dog.wav"}
